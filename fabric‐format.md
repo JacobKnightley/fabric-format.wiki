@@ -1,5 +1,3 @@
-# fabric-format
-
 A zero-config formatter for **Microsoft Fabric notebooks**.
 
 ## Philosophy
