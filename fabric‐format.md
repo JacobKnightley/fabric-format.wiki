@@ -1,6 +1,6 @@
 A zero-config formatter for **Microsoft Fabric notebooks**.
 
-## Philosophy
+# Philosophy
 
 **Opinionated by design.** This formatter has one style, enforced everywhere, with no configuration options—and no plans to add any.
 
@@ -8,7 +8,7 @@ Built this for teams who want consistent notebook formatting without endless deb
 
 The focus is on clean, consistent output—not tailored experiences or nuanced edge cases.
 
-## Browser Extension
+# Browser Extension
 
 Format Fabric notebooks directly in your browser with a single click.
    
@@ -19,10 +19,7 @@ Format Fabric notebooks directly in your browser with a single click.
 3. Open a notebook in Microsoft Fabric
 4. Click the ![Format button in Fabric notebook toolbar](assets/extension-format-button.png) button in the notebook toolbar
 
-
-
-
-## CLI
+# CLI
 Format Fabric notebook-content files synced from a workspace in a repository.
 
 
@@ -45,25 +42,25 @@ echo "select * from t" | fabfmt check --type sparksql   # Check from stdin
 ```
 
 
-### Supported File Types
+## Supported File Types
 
 - `.py` — Python notebooks
 - `.scala` — Scala notebooks
 - `.r` — R notebooks
 - `.sql` — SQL notebooks
 
-## Supported Languages
+# Supported Languages
 
 - Spark SQL
 - Python
 
 > **Note:** All other language cells are preserved as-is.
 
-### Spark SQL
+## Spark SQL
 
 Custom formatter built on [Apache Spark's official ANTLR grammar](https://github.com/apache/spark/tree/master/sql/api/src/main/antlr4/org/apache/spark/sql/catalyst/parser). If Spark supports the syntax, fabric-format formats it correctly.
 
-#### Style Overview
+### Style Overview
 
 | Element                | Formatting                 |
 | ---------------------- | -------------------------- |
@@ -77,7 +74,7 @@ Custom formatter built on [Apache Spark's official ANTLR grammar](https://github
 
 See [SQL_STYLE_GUIDE.md](./SQL_STYLE_GUIDE.md) for complete rules and examples.
 
-#### Format Directives
+### Format Directives
 
 ##### `fmt: off`
 
@@ -132,7 +129,7 @@ SELECT
 FROM t
 ```
 
-### Python
+## Python
 
 Formatted via [Ruff](https://docs.astral.sh/ruff/) with sensible defaults:
 
@@ -143,9 +140,9 @@ Formatted via [Ruff](https://docs.astral.sh/ruff/) with sensible defaults:
 
 Magic commands (`%%sql`, `%run`, etc.) are preserved.
 
-#### Format Directives
+### Format Directives
 
-##### `fmt: off` / `fmt: on`
+#### `fmt: off` / `fmt: on`
 
 Disable formatting for a block of code:
 
@@ -159,7 +156,7 @@ matrix = [
 # fmt: on
 ```
 
-##### `fmt: skip`
+#### `fmt: skip`
 
 Skip formatting for a single statement:
 
