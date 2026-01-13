@@ -6,4 +6,4 @@
 * [Python](https://github.com/JacobKnightley/fabric-format/wiki/Python)
 
 **Style Guides**
-* [Spark SQL](https://github.com/JacobKnightley/fabric-format/wiki/sparkql-style)
+* [Spark SQL](https://github.com/JacobKnightley/fabric-format/wiki/Spark-SQL-Style-Guide)
