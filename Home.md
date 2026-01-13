@@ -17,7 +17,7 @@ Format Fabric notebooks directly in your browser with a single click.
 1. Install the Edge extension [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fabric-format/pagkopelpfjaedelgckkbmcepekgheaj)
     > Until Chrome is supported, download the [extension](https://github.com/jacobknightley/fabric-format/releases) and [unpack](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked) in chrome developer mode
 3. Open a notebook in Microsoft Fabric
-4. Click the ![Format button in Fabric notebook toolbar](assets/extension-format-button.png) button in the notebook toolbar
+4. Click the ![Format button in Fabric notebook toolbar](../blob/main/assets/extension-format-button.png) button in the notebook toolbar
 
 # CLI
 Format Fabric notebook-content files synced from a workspace in a repository.
