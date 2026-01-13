@@ -1,8 +1,6 @@
-# My menu
-* [fabric-format][fabric-format]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+**Wiki**
+* [Home][https://github.com/JacobKnightley/fabric-format/wiki/fabric‐format]
 
-[fabric-format]: https://github.com/JacobKnightley/fabric-format/wiki/fabric‐format
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+Supported Languages
+* [Spark SQL][https://github.com/JacobKnightley/fabric-format/wiki/sparkql]
+* [Python][https://github.com/JacobKnightley/fabric-format/wiki/python]
