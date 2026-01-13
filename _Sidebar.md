@@ -1,5 +1,5 @@
 # My menu
-* [Home][home]
+* [fabric-format][fabric-format]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
