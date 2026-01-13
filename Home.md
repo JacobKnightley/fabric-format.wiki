@@ -44,7 +44,7 @@ echo "select * from t" | fabfmt check --type sparksql   # Check from stdin
 
 ## Supported File Types
 
-- `.py` — Python notebooks
-- `.scala` — Scala notebooks
-- `.r` — R notebooks
-- `.sql` — SQL notebooks
+- `notebook-content.py` — Python notebooks
+- `notebook-content.scala` — Scala notebooks
+- `notebook-content.r` — R notebooks
+- `notebook-content.sql` — SQL notebooks
